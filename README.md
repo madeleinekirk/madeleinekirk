@@ -29,6 +29,7 @@ Does alignment pretraining make an LLM's safety more robust to fine-tuning attac
 | [**Multimodal Agentic RAG**](https://github.com/madeleinekirk/multimodal-agentic-rag) | CLIP image retrieval and BLIP grounding, with an agent that routes tool calls and logs a full trace | CLIP · BLIP · PyTorch |
 | [**Distributed PEFT**](https://github.com/madch3m/peft-distributed) | 3-node distributed LoRA fine-tuning of Phi-2 with FedAvg aggregation *(team project)* | PEFT · Docker · HF Spaces |
 | [**Tiny LLM from Scratch**](https://github.com/madeleinekirk/tiny-llm-pretrain-sft) | Tokenizer, GPT-2-style pretraining and instruction tuning, plus a forgetting analysis | SentencePiece · Transformers |
+| [**YOLOv1 from Scratch**](https://github.com/madeleinekirk/YOLOv1-object-detection-from-scratch) | Full YOLOv1 detector (24 conv layers, paper's loss) implemented by hand and trained on a COCO subset *(team project)* | PyTorch · COCO |
 | [**VS Code Extension Testing**](https://github.com/madeleinekirk/vscode-extension-fast-check) | Property-based testing of 199 extensions; found **6 real race conditions** | fast-check · TypeScript |
 | [**F1 Data Audit**](https://github.com/madeleinekirk/Formula-One-Project) | Found the target leakage behind R² ≈ 0.99, then rebuilt with race-grouped validation | scikit-learn · XGBoost |
  
