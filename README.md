@@ -1,5 +1,5 @@
 <div align="center">
-# Madeleine Kirk
+Madeleine Kirk
  
 **AI Engineer · LLM fine-tuning, safety & evaluation**
  
