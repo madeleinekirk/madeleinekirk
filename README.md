@@ -25,7 +25,7 @@ Does alignment pretraining make an LLM's safety more robust to fine-tuning attac
 ## Current Work
 
 ### [mad-skills: Tested Claude Agent Skills](https://github.com/madeleinekirk/mad-skills)
-AI agent skills are easy to write and hard to trust, so I built them like software. Three Claude Agent Skills: a skill linter with headless trigger tests and majority voting for flaky prompts, a pre-commit preflight with masked secret scanning, and a job-application tailor whose provenance check rejects any number, employer or date it can't trace to my real experience. **246 tests**, CI on Python 3.11 and 3.12, and the skills **caught real bugs in each other**.
+AI agent skills are easy to write and hard to trust, so I built them like software. Four Claude Agent Skills: a skill linter with headless trigger tests and majority voting for flaky prompts, a pre-commit preflight with masked secret scanning, a job-application tailor whose provenance check rejects any number, employer or date it can't trace to my real experience, and a website auditor for broken links, accessibility and metadata that I ran on my own site. **319 tests**, CI on Python 3.11 and 3.12, and the skills **caught real bugs in each other**.
 
 `Python` `Claude Code` `GitHub Actions` `pytest`
 
