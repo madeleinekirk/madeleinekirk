@@ -9,6 +9,7 @@ AI Engineering M.S. @ Auburn University · Open to AI/ML engineering roles
 [![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:madeleine_kirk@outlook.com)
  
 </div>
+
 ---
  
 I train, fine-tune and evaluate large language models, and I care about whether results actually hold up. My work spans **AI safety research**, **LLM post-training** (SFT, RL fine-tuning, LoRA), **retrieval and agents**, and **rigorous evaluation**, including catching leakage in data that looks too good to be true.
@@ -20,7 +21,19 @@ Does alignment pretraining make an LLM's safety more robust to fine-tuning attac
 **Result:** at 5–10% harmful training data, the alignment-pretrained model produced **about 21–23 percentage points fewer harmful replies**.
  
 `PyTorch` `QLoRA` `Llama Guard 3` `Bayesian statistics`
- 
+
+## Current Work
+
+### [mad-skills: Tested Claude Agent Skills](https://github.com/madeleinekirk/mad-skills)
+AI agent skills are easy to write and hard to trust, so I built them like software. Three Claude Agent Skills: a skill linter with headless trigger tests and majority voting for flaky prompts, a pre-commit preflight with masked secret scanning, and a job-application tailor whose provenance check rejects any number, employer or date it can't trace to my real experience. **246 tests**, CI on Python 3.11 and 3.12, and the skills **caught real bugs in each other**.
+
+`Python` `Claude Code` `GitHub Actions` `pytest`
+
+### ShipLLM *(in progress)*
+A production-style LLM platform with evaluation-gated releases, canary deployments and automatic rollback.
+
+`FastAPI` `Postgres` `Redis`
+
 ## Projects
  
 | Project | Description | Stack |
@@ -34,7 +47,7 @@ Does alignment pretraining make an LLM's safety more robust to fine-tuning attac
 | [**F1 Data Audit**](https://github.com/madeleinekirk/Formula-One-Project) | Found the target leakage behind R² ≈ 0.99, then rebuilt with race-grouped validation | scikit-learn · XGBoost |
  
 ## Tech Stack
- 
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
@@ -44,5 +57,9 @@ Does alignment pretraining make an LLM's safety more robust to fine-tuning attac
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
  
 **LLM methods:** LoRA / QLoRA · SFT · RL fine-tuning (PPO-style) · RAG · agents and tool use · safety evaluation
+
+**Engineering practice:** CI/CD · pytest · fuzzing · property-based testing · evals for agent tools
